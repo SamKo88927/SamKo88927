@@ -41,6 +41,20 @@ Ships 13 tested presets, from the LeRobot SO-ARM100 to the UR10e and Franka Pand
 
 <a href="https://github.com/SamKo88927/mjguard"><img src="https://raw.githubusercontent.com/SamKo88927/mjguard/main/docs/media/demo.gif" alt="mjguard demo: a simulated Franka Panda refuses a move into the table and an out-of-reach move, then follows the suggested safe point" width="480"></a>
 
+## Research (simulation studies)
+
+Two studies on making a low-cost servo arm reliable, each with a technical report, figures and reproducible code.
+Both are simulation studies so far; hardware validation is the next step.
+
+- **[armdoctor](https://github.com/SamKo88927/armdoctor)** · fault detection from a short self-test against a MuJoCo
+  twin: says which joint and which fault (payload, encoder zero offset, friction, weak servo, backlash) and how large.
+  At a 5% false-alarm rate on held-out runs, the fault type is right in 92-97% of detected faults.
+  [Technical report](https://github.com/SamKo88927/armdoctor/blob/main/TECH_REPORT.md)
+- **[arm-calib](https://github.com/SamKo88927/arm-calib)** · wrist-camera calibration and grasp-time re-localisation for
+  a servo arm whose joint readings are only good to ~0.3°: re-localising on a printed board at grasp time brings the
+  target error from ~7 mm to under 1 mm (p95).
+  [Technical report](https://github.com/SamKo88927/arm-calib/blob/main/TECH_REPORT.md)
+
 ## Stack
 
 TypeScript · Python · Node.js · Postgres · Redis · GCP · AWS · Kubernetes · Terraform · ONNX · MuJoCo
