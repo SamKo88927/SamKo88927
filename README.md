@@ -41,6 +41,23 @@ Ships 13 tested presets, from the LeRobot SO-ARM100 to the UR10e and Franka Pand
 
 <a href="https://github.com/SamKo88927/mjguard"><img src="https://raw.githubusercontent.com/SamKo88927/mjguard/main/docs/media/demo.gif" alt="mjguard demo: a simulated Franka Panda refuses a move into the table and an out-of-reach move, then follows the suggested safe point" width="480"></a>
 
+### [fdmguard](https://github.com/SamKo88927/fdmguard)
+
+[![PyPI](https://img.shields.io/pypi/v/fdmguard)](https://pypi.org/project/fdmguard/)
+[![CI](https://github.com/SamKo88927/fdmguard/actions/workflows/ci.yml/badge.svg)](https://github.com/SamKo88927/fdmguard/actions/workflows/ci.yml)
+
+Function-first checks for 3D-printed parts, for agents and people who edit them: sweeps a part along its real
+insertion path (straight, rotation or multi-leg) with FDM over-size, finds thin necks and strips, sizes printed holes,
+screens bed stability, and compares every option against the unchanged original before ranking print metrics.
+CLI, Python library and MCP server (`uvx fdmguard serve`).
+
+## Open-source contributions
+
+- **[vLLM Semantic Router](https://github.com/vllm-project/semantic-router)** (Go) · routing preview now reports the
+  model the live router actually uses when no decision matches, and stays empty when the config has no routing
+  decisions, with tests and API docs ([#7660](https://github.com/vllm-project/semantic-router/pull/7660)); corrected
+  config guidance in AGENTS.md ([#7598](https://github.com/vllm-project/semantic-router/pull/7598)).
+
 ## Research (simulation studies)
 
 Two studies on making a low-cost servo arm reliable, each with a technical report, figures and reproducible code.
